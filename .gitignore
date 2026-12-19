@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+data/raw/*.csv
+data/processed/*.csv
+models/*.joblib
+outputs/*
+!data/**/.gitkeep
+!models/.gitkeep
+!outputs/.gitkeep
+.DS_Store
